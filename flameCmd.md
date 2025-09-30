@@ -1,0 +1,1 @@
+perf script --inline|./stackcollapse-perf.pl --all|./flamegraph.pl > out.svg

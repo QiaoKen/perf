@@ -1,0 +1,1 @@
+perf record -o perf2.data   --buildid-all -g -e cpu-clock   -p 15247 -- sleep 10
